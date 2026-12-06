@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "py314_agent_compat"
+version = "0.1.0"
+description = "Scanner and compatibility fixer for agentic AI frameworks moving to Python 3.14"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "packaging>=23.0",
+]
+
+[project.scripts]
+py314-scan = "py314_agent_compat.cli:main"
